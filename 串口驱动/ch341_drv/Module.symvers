@@ -1,0 +1,2 @@
+0xd06ac4e3	tty_encode_baud_rate	/home/ch341_drv/tty_ioctl	EXPORT_SYMBOL_GPL
+0x45d64a81	tty_termios_copy_hw	/home/ch341_drv/tty_ioctl	EXPORT_SYMBOL

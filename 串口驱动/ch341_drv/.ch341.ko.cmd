@@ -1,0 +1,1 @@
+cmd_/mnt/hgfs/linux_share/ch341_drv/ch341.ko := ld -m elf_i386 -m elf_i386 -r -o /mnt/hgfs/linux_share/ch341_drv/ch341.ko /mnt/hgfs/linux_share/ch341_drv/ch341.o /mnt/hgfs/linux_share/ch341_drv/ch341.mod.o
